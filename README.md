@@ -15,3 +15,10 @@ This repository contains assignments and coursework completed as part of the **Y
 -   Object storage vs. local hard disk
 -   Static website hosting on Vercel at https://avishek-shyamnagar.vercel.app
 -   Google Drive 5-file upload with view-only sharing
+### Week 3
+- **`Week 3 Assignment- Design a Cloud Setup (2).docx`**
+  - AWS Cloud & VPC architecture for a 1,000-visitor/day online store
+  - Internet Gateway and Public/Private Subnets for network isolation and routing
+  - Application Load Balancer (ALB) distributing traffic across EC2 instances with Auto Scaling
+  - Amazon RDS for managed relational database storage and Amazon S3 for static assets/media
+  - AWS Backup for automated data protection and recovery
